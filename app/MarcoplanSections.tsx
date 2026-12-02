@@ -134,12 +134,10 @@ function LogoCarousel({ title, items, folder }: { title: string; items: string[]
     <div className="logo-carousel">
       <div className="carousel-heading">
         <h3>{title}</h3>
-        {title === "Clientes" && (
-          <div>
-            <button type="button" onClick={() => move(-1)} aria-label="Clientes anteriores">‹</button>
-            <button type="button" onClick={() => move(1)} aria-label="Próximos clientes">›</button>
-          </div>
-        )}
+        <div>
+          <button type="button" onClick={() => move(-1)} aria-label={`${title} anteriores`}>‹</button>
+          <button type="button" onClick={() => move(1)} aria-label={`Próximos ${title.toLowerCase()}`}>›</button>
+        </div>
       </div>
       <div className="logo-track" ref={track}>
         {items.map(([name, file]) => <div className="logo-slide" key={`${name}-${file}`} title={name}><img src={`/assets/${folder}/${encodeURI(file)}`} alt={name} /></div>)}
