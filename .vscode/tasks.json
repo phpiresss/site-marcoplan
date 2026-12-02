@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Criar projeto Next.js",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-next-app@latest",
+				".",
+				"--typescript",
+				"--eslint",
+				"--app",
+				"--use-npm",
+				"--empty",
+				"--no-tailwind",
+				"--import-alias",
+				"@/*",
+				"--yes"
+			]
+		}
+	]
+}
